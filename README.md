@@ -1,29 +1,37 @@
 # Mouaad Arejdal
 
-**Data science engineering student at INPT · Python, TypeScript, and local AI**
+![Tools I use. Dark blue signal waves represent a course PDF passing through Qwen into a study note.](./assets/obsidian-banner.svg)
 
-I build software around workflows I use myself. My current focus is taking a messy input such as a PDF, a quick note, or a product list and turning it into something I can study, organize, or publish.
+**Data science engineering student at INPT, Rabat.** I build local-first tools for studying, organizing work, and automating repetitive tasks.
 
-## Selected projects
+## 01 / Featured build
 
-### [StudyFlow](https://github.com/mouaadarejdal-beep/StudyFlow) · Local AI for studying computer science
+### [StudyFlow](https://github.com/mouaadarejdal-beep/StudyFlow)
+A study workspace that lets you read a course PDF, ask a local Qwen model about the selected material, and keep your notes alongside the lesson. Built with React, TypeScript, FastAPI, SQLite, and Ollama.
 
-Read course PDFs, write Markdown notes, and move from a lesson to flashcards or a practice exam in one workspace. A local Qwen model answers questions using selected course material through Ollama. Core study tools run offline.
+<a href="https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/docs/media/local-qwen-demo.gif"><img src="./assets/studyflow-in-action.jpg" alt="StudyFlow’s PDF companion answering a least-squares question with Qwen3 4B and showing the selected course page under Sources used." width="100%"></a>
 
-**Under the hood** · React and TypeScript on top of a FastAPI backend. SQLite stores study data and queues inference jobs.
+[Watch the 20-second demo →](https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/docs/media/local-qwen-demo.gif) · [Read the architecture →](https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/ARCHITECTURE.md)
 
-[Watch the local Qwen demo](https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/docs/media/local-qwen-demo.gif) · [Read the architecture](https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/ARCHITECTURE.md)
+## 02 / More projects
 
-### [Second Brain](https://github.com/mouaadarejdal-beep/second-brain) · From quick idea to scheduled work
+### [Second Brain](https://github.com/mouaadarejdal-beep/second-brain) · Personal planning
+Capture a rough idea, turn it into a task, and give it a spot on your calendar. The browser version runs without an account.
 
-Capture an idea, promote it to a task or project, and schedule it on a calendar. Daily routines and reflections live in the same app.
+[See idea → scheduled task](https://github.com/mouaadarejdal-beep/second-brain#from-idea-to-scheduled-task) · [Run it locally](https://github.com/mouaadarejdal-beep/second-brain#try-it-in-your-browser)
 
-**Under the hood** · One React and TypeScript codebase for Windows and Android, packaged with Electron and Capacitor. Data lives on-device, with optional Supabase sync.
+### [Graveyard](https://github.com/mouaadarejdal-beep/graveyard) · Repository analysis
+See what Git history can tell you about a codebase, and what it can’t. The documented showcase compares full and shallow history on the same synthetic repository.
 
-[See an idea become a scheduled task](https://github.com/mouaadarejdal-beep/second-brain#from-idea-to-scheduled-task) · [Run in your browser](https://github.com/mouaadarejdal-beep/second-brain#try-it-in-your-browser)
+[Compare the two cases](https://github.com/mouaadarejdal-beep/graveyard#readme)
 
-### [MECADO](https://github.com/mouaadarejdal-beep/my-shop) · Product catalog and publishing automation
+### [MECADO](https://github.com/mouaadarejdal-beep/my-shop) · Catalog automation
+A Python generator turns structured product data into content for a French-language Hugo storefront.
 
-A French-language storefront built with Hugo. Python scripts generate product content for the catalog, and the repository includes a Netlify build configuration.
+[Read the generator](https://github.com/mouaadarejdal-beep/my-shop/blob/master/estore_products.py) · [Browse the generated pages](https://github.com/mouaadarejdal-beep/my-shop/tree/master/content/products)
 
-[See the Python catalog generator](https://github.com/mouaadarejdal-beep/my-shop/blob/master/estore_products.py) · [Browse the generated product pages](https://github.com/mouaadarejdal-beep/my-shop/tree/master/content/products)
+## 03 / What I build with
+
+**Data & local AI:** Python, SQLite, Ollama · **Web:** TypeScript, React, FastAPI · **Tooling:** Git, Linux
+
+[Browse all repositories →](https://github.com/mouaadarejdal-beep?tab=repositories)
