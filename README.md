@@ -12,7 +12,7 @@ Read course PDFs, write Markdown notes, and move from a lesson to flashcards or 
 
 **Under the hood** · React and TypeScript on top of a FastAPI backend. SQLite stores study data and queues inference jobs.
 
-[See the PDF-to-tutor screenshot](https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/style-captures/pdf-companion.png) · [Read the architecture](https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/ARCHITECTURE.md)
+[Watch the local Qwen demo](https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/docs/media/local-qwen-demo.gif) · [Read the architecture](https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/ARCHITECTURE.md)
 
 ### [Second Brain](https://github.com/mouaadarejdal-beep/second-brain) · From quick idea to scheduled work
 
