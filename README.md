@@ -1,8 +1,8 @@
-# Mouaad Arejdal
-
 ![Mouaad Arejdal. Data · Local AI · Automation.](./assets/obsidian-banner-data-ai-automation.svg)
 
 **Data science engineering student at INPT, Rabat.** I build local-first tools for studying, organizing work, and automating repetitive tasks.
+
+## Tools I use
 
 **Full-stack development:** TypeScript, React, FastAPI · **Data & automation:** Python, SQLite · **Local AI:** Ollama
 
