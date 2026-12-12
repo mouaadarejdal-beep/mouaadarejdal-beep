@@ -4,6 +4,8 @@
 
 **Data science engineering student at INPT, Rabat.** I build local-first tools for studying, organizing work, and automating repetitive tasks.
 
+**Full-stack development:** TypeScript, React, FastAPI · **Data & automation:** Python, SQLite · **Local AI:** Ollama
+
 ## 01 / Featured build
 
 ### [StudyFlow](https://github.com/mouaadarejdal-beep/StudyFlow)
@@ -26,9 +28,5 @@ Capture a rough idea, turn it into a task, and give it a spot on your calendar. 
 See what Git history can tell you about a codebase, and what it can’t. The documented showcase compares full and shallow history on the same synthetic repository.
 
 [Compare the two cases](https://github.com/mouaadarejdal-beep/graveyard#readme)
-
-## 03 / What I build with
-
-**Data & local AI:** Python, SQLite, Ollama · **Web:** TypeScript, React, FastAPI · **Tooling:** Git, Linux
 
 [Browse all repositories →](https://github.com/mouaadarejdal-beep?tab=repositories)
