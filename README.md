@@ -9,6 +9,10 @@
 ### [StudyFlow](https://github.com/mouaadarejdal-beep/StudyFlow)
 A study workspace that lets you read a course PDF, ask a local Qwen model about the selected material, and keep your notes alongside the lesson. Built with React, TypeScript, FastAPI, SQLite, and Ollama.
 
+![StudyFlow Studio V4 Code Lab, with the subject explorer and local Qwen companion.](./assets/studyflow-v4-code-lab.png)
+
+*StudyFlow Studio V4 workspace preview. The Qwen demo below is a separate recording.*
+
 [Watch the 20-second demo →](https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/docs/media/local-qwen-demo.gif) · [Read the architecture →](https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/ARCHITECTURE.md)
 
 ## 02 / More projects
