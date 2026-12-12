@@ -1,6 +1,6 @@
 # Mouaad Arejdal
 
-![Tools I use. Dark blue signal waves represent a course PDF passing through Qwen into a study note.](./assets/obsidian-banner.svg)
+![Mouaad Arejdal. Data Science Engineering Student. Full-stack development and local AI.](./assets/obsidian-banner.svg)
 
 **Data science engineering student at INPT, Rabat.** I build local-first tools for studying, organizing work, and automating repetitive tasks.
 
