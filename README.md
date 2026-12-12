@@ -1,6 +1,6 @@
 # Mouaad Arejdal
 
-![Mouaad Arejdal. Data Science Engineering Student. Full-stack development and local AI.](./assets/obsidian-banner.svg)
+![Mouaad Arejdal. Data · Local AI · Automation.](./assets/obsidian-banner-data-ai-automation.svg)
 
 **Data science engineering student at INPT, Rabat.** I build local-first tools for studying, organizing work, and automating repetitive tasks.
 
@@ -26,11 +26,6 @@ Capture a rough idea, turn it into a task, and give it a spot on your calendar. 
 See what Git history can tell you about a codebase, and what it can’t. The documented showcase compares full and shallow history on the same synthetic repository.
 
 [Compare the two cases](https://github.com/mouaadarejdal-beep/graveyard#readme)
-
-### [MECADO](https://github.com/mouaadarejdal-beep/my-shop) · Catalog automation
-A Python generator turns structured product data into content for a French-language Hugo storefront.
-
-[Read the generator](https://github.com/mouaadarejdal-beep/my-shop/blob/master/estore_products.py) · [Browse the generated pages](https://github.com/mouaadarejdal-beep/my-shop/tree/master/content/products)
 
 ## 03 / What I build with
 
