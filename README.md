@@ -1,32 +1,45 @@
-![Mouaad Arejdal. Data · Local AI · Automation.](./assets/obsidian-banner-data-ai-automation.svg)
+![Mouaad Arejdal. Data · Local AI · Automation.](./assets/obsidian-banner-signal.svg)
 
 **Data science engineering student at INPT, Rabat.** I build local-first tools for studying, organizing work, and automating repetitive tasks.
 
 ## Tools I use
 
-**Full-stack development:** TypeScript, React, FastAPI · **Data & automation:** Python, SQLite · **Local AI:** Ollama
+| ◈ Full-stack development | ◇ Data & automation | ◎ Local AI |
+| --- | --- | --- |
+| TypeScript · React · FastAPI | Python · SQLite | Ollama · Qwen |
 
 ## 01 / Featured build
 
-### [StudyFlow](https://github.com/mouaadarejdal-beep/StudyFlow)
-A study workspace that lets you read a course PDF, ask a local Qwen model about the selected material, and keep your notes alongside the lesson. Built with React, TypeScript, FastAPI, SQLite, and Ollama.
+### [StudyFlow](https://github.com/mouaadarejdal-beep/StudyFlow) · Local AI for studying
 
-![StudyFlow Studio V4 Code Lab, with the subject explorer and local Qwen companion.](./assets/studyflow-v4-code-lab.png)
+Read a course PDF, ask a local Qwen model about the material you select, and keep your notes beside the lesson.
 
-*StudyFlow Studio V4 workspace preview. The Qwen demo below is a separate recording.*
+[![StudyFlow Studio V4 Code Lab, with the subject explorer and local Qwen companion. Open the separate Qwen demo.](./assets/studyflow-v4-code-lab.png)](https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/docs/media/local-qwen-demo.gif)
 
-[Watch the 20-second demo →](https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/docs/media/local-qwen-demo.gif) · [Read the architecture →](https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/ARCHITECTURE.md)
+*Above: the StudyFlow Studio V4 workspace. The separate demo shows Qwen answering a question from a course PDF.*
 
-## 02 / More projects
+**[Watch the 20-second Qwen demo →](https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/docs/media/local-qwen-demo.gif)** · [Read the architecture](https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/ARCHITECTURE.md)
 
-### [Second Brain](https://github.com/mouaadarejdal-beep/second-brain) · Personal planning
+## 02 / Project gallery
+
+### [Second Brain](https://github.com/mouaadarejdal-beep/second-brain) · From idea to scheduled task
+
 Capture a rough idea, turn it into a task, and give it a spot on your calendar. The browser version runs without an account.
 
-[See idea → scheduled task](https://github.com/mouaadarejdal-beep/second-brain#from-idea-to-scheduled-task) · [Run it locally](https://github.com/mouaadarejdal-beep/second-brain#try-it-in-your-browser)
+| 01 · Capture an idea | 02 · Schedule the task |
+| --- | --- |
+| [![Idea saved in the Second Brain inbox](https://raw.githubusercontent.com/mouaadarejdal-beep/second-brain/main/docs/images/capture-idea.jpg)](https://github.com/mouaadarejdal-beep/second-brain#from-idea-to-scheduled-task) | [![Converted task on the Second Brain home screen](https://raw.githubusercontent.com/mouaadarejdal-beep/second-brain/main/docs/images/scheduled-task.jpg)](https://github.com/mouaadarejdal-beep/second-brain#from-idea-to-scheduled-task) |
 
-### [Graveyard](https://github.com/mouaadarejdal-beep/graveyard) · Repository analysis
-See what Git history can tell you about a codebase, and what it can’t. The documented showcase compares full and shallow history on the same synthetic repository.
+[See the walkthrough →](https://github.com/mouaadarejdal-beep/second-brain#from-idea-to-scheduled-task) · [Run it in your browser](https://github.com/mouaadarejdal-beep/second-brain#try-it-in-your-browser)
 
-[Compare the two cases](https://github.com/mouaadarejdal-beep/graveyard#readme)
+### [Graveyard](https://github.com/mouaadarejdal-beep/graveyard) · What Git history actually tells you
+
+Inspect evidence behind a file flagged for inactivity. The showcase compares full and shallow Git histories for the same synthetic repository, so you can see what changes when evidence is missing.
+
+[![Graveyard’s full-history showcase, with an interactive cemetery and file evidence panel](https://raw.githubusercontent.com/mouaadarejdal-beep/graveyard/main/docs/images/showcase.jpg)](https://github.com/mouaadarejdal-beep/graveyard#try-the-interactive-showcase)
+
+[Compare the two cases →](https://github.com/mouaadarejdal-beep/graveyard#try-the-interactive-showcase)
+
+---
 
 [Browse all repositories →](https://github.com/mouaadarejdal-beep?tab=repositories)
