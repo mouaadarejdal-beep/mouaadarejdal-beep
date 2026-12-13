@@ -1,4 +1,4 @@
-![Mouaad Arejdal. Data · Local AI · Automation.](./assets/workbench/hero.svg)
+![Mouaad Arejdal. Data · Local AI · Automation.](./assets/workbench-motion/hero.svg)
 
 **Data science engineering student at INPT, Rabat.** I build local-first tools for studying, organizing work, and automating repetitive tasks.
 
@@ -12,7 +12,7 @@
 
 | StudyFlow | Second Brain | Graveyard |
 | :---: | :---: | :---: |
-| [![StudyFlow: PDF → Qwen → notes](./assets/workbench/studyflow.svg)](https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/docs/media/local-qwen-demo.gif) | [![Second Brain: Idea → task → calendar](./assets/workbench/second-brain.svg)](https://github.com/mouaadarejdal-beep/second-brain#from-idea-to-scheduled-task) | [![Graveyard: Commit → file evidence](./assets/workbench/graveyard.svg)](https://github.com/mouaadarejdal-beep/graveyard#try-the-interactive-showcase) |
+| [![StudyFlow: PDF → Qwen → notes](./assets/workbench-motion/studyflow.svg)](https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/docs/media/local-qwen-demo.gif) | [![Second Brain: Idea → task → calendar](./assets/workbench-motion/second-brain.svg)](https://github.com/mouaadarejdal-beep/second-brain#from-idea-to-scheduled-task) | [![Graveyard: Commit → file evidence](./assets/workbench-motion/graveyard.svg)](https://github.com/mouaadarejdal-beep/graveyard#try-the-interactive-showcase) |
 
 ## Preview / Featured build
 
