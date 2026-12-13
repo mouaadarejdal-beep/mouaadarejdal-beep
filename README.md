@@ -1,4 +1,4 @@
-![Mouaad Arejdal. Data · Local AI · Automation.](./assets/obsidian-banner-signal.svg)
+![Mouaad Arejdal. Data · Local AI · Automation.](./assets/workbench/hero.svg)
 
 **Data science engineering student at INPT, Rabat.** I build local-first tools for studying, organizing work, and automating repetitive tasks.
 
@@ -8,7 +8,13 @@
 | --- | --- | --- |
 | TypeScript · React · FastAPI | Python · SQLite | Ollama · Qwen |
 
-## 01 / Featured build
+## Explorer / Open projects
+
+| StudyFlow | Second Brain | Graveyard |
+| :---: | :---: | :---: |
+| [![StudyFlow: PDF → Qwen → notes](./assets/workbench/studyflow.svg)](https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/docs/media/local-qwen-demo.gif) | [![Second Brain: Idea → task → calendar](./assets/workbench/second-brain.svg)](https://github.com/mouaadarejdal-beep/second-brain#from-idea-to-scheduled-task) | [![Graveyard: Commit → file evidence](./assets/workbench/graveyard.svg)](https://github.com/mouaadarejdal-beep/graveyard#try-the-interactive-showcase) |
+
+## Preview / Featured build
 
 ### [StudyFlow](https://github.com/mouaadarejdal-beep/StudyFlow) · Local AI for studying
 
@@ -20,7 +26,7 @@ Read a course PDF, ask a local Qwen model about the material you select, and kee
 
 **[Watch the 20-second Qwen demo →](https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/docs/media/local-qwen-demo.gif)** · [Read the architecture](https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/ARCHITECTURE.md)
 
-## 02 / Project gallery
+## Preview / Project gallery
 
 ### [Second Brain](https://github.com/mouaadarejdal-beep/second-brain) · From idea to scheduled task
 
