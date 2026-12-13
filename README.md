@@ -40,6 +40,14 @@ Inspect evidence behind a file flagged for inactivity. The showcase compares ful
 
 [Compare the two cases →](https://github.com/mouaadarejdal-beep/graveyard#try-the-interactive-showcase)
 
+## 03 / Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contribution-snake/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/contribution-snake/snake-light.svg">
+  <img alt="Animated snake eating squares on Mouaad’s GitHub contribution calendar" src="./assets/contribution-snake/snake-light.svg" width="100%">
+</picture>
+
 ---
 
 [Browse all repositories →](https://github.com/mouaadarejdal-beep?tab=repositories)
