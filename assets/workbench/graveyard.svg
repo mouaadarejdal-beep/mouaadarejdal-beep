@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="242" viewBox="0 0 380 242" role="img"><title>Graveyard</title><desc>Commit → file evidence</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111a2b"/><stop offset="1" stop-color="#302737"/></linearGradient><pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#ffd1a1" opacity=".15"/></pattern></defs>
+<rect x="1" y="1" width="378" height="240" rx="18" fill="url(#bg)" stroke="#445779"/>
+<path d="M16 46H364" stroke="#415270"/><path d="M18 46H86" stroke="#ffd1a1" stroke-width="2"/>
+<text x="21" y="30" fill="#ffd1a1" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">03 / GIT HISTORY</text><circle cx="353" cy="25" r="3" fill="#ffd1a1"/>
+<text x="21" y="85" fill="#f2f5ff" font-family="system-ui,-apple-system,BlinkMacSystemFont,sans-serif" font-size="36" font-weight="740">Graveyard</text>
+<rect x="19" y="105" width="342" height="84" rx="8" fill="url(#dots)"/>
+<g fill="none" stroke="#ffd1a1" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M108 166h35c14 0 28-12 28-27v-8m-26 35h32m18 0h14l13-12"/><circle cx="108" cy="166" r="5"/><circle cx="171" cy="129" r="5"/><circle cx="185" cy="166" r="6"/><path d="M221 168v-24a18 18 0 0 1 36 0v24zM232 145h14m-14 9h10"/></g>
+<text x="21" y="218" fill="#d5dff4" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="17">Commit → file evidence</text><path d="M344 210h13m-5-5 5 5-5 5" stroke="#ffd1a1" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
