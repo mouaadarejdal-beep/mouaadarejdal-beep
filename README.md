@@ -4,6 +4,10 @@
 
 ## Tools I use
 
+<p align="center">
+  <img src="./assets/workbench/tool-icons.svg" alt="TypeScript, React, FastAPI, Python, SQLite, Figma, Ollama, and Git" width="433">
+</p>
+
 | ◈ Full-stack development | ◇ Data & automation | ◎ Local AI |
 | --- | --- | --- |
 | TypeScript · React · FastAPI | Python · SQLite | Ollama · Qwen |
