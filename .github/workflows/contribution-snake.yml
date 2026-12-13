@@ -1,0 +1,66 @@
+name: Contribution snake
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/contribution-snake.yml']
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - name: Render contribution calendar
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: mouaadarejdal-beep
+          outputs: |
+            dist/snake-light.svg?palette=github-light&color_snake=%233050bc
+            dist/snake-dark.svg?palette=github-dark&color_snake=%235cd4ff
+      - name: Store SVGs
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: contribution-snake
+          path: dist/snake-*.svg
+          if-no-files-found: error
+          retention-days: 1
+  publish:
+    needs: generate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Check out profile
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+      - name: Retrieve generated SVGs
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: contribution-snake
+          path: assets/contribution-snake
+      - name: Publish if updated
+        run: |
+          set -euo pipefail
+          for img in assets/contribution-snake/snake-{light,dark}.svg; do
+            test -s "$img"
+            grep -q '<svg' "$img"
+          done
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/contribution-snake/snake-{light,dark}.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Refresh GitHub contribution snake'
+          git pull --rebase origin main
+          git push origin HEAD:main
