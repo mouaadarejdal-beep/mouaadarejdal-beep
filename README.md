@@ -32,10 +32,6 @@ Read a course PDF, ask a local Qwen model about the material you select, and kee
 
 Capture a rough idea, turn it into a task, and give it a spot on your calendar. The browser version runs without an account.
 
-**Desktop · Today dashboard**
-
-![Second Brain’s desktop Today dashboard, showing the next priority, afternoon schedule, and daily totals](./assets/second-brain/today-desktop.webp)
-
 **Mobile · Expressive Momentum design preview**
 
 ![Four Second Brain mobile layouts: Today, To-do, Program, and Notes](./assets/second-brain/expressive-momentum-mobile.webp)
