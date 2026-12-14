@@ -16,7 +16,7 @@
 
 | StudyFlow | Second Brain | Graveyard |
 | :---: | :---: | :---: |
-| [![StudyFlow: PDF → Qwen → notes](./assets/workbench-motion/studyflow.svg)](https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/docs/media/local-qwen-demo.gif) | [![Second Brain: Idea → task → calendar](./assets/workbench-motion/second-brain.svg)](https://github.com/mouaadarejdal-beep/second-brain#from-idea-to-scheduled-task) | [![Graveyard: Commit → file evidence](./assets/workbench-motion/graveyard.svg)](https://github.com/mouaadarejdal-beep/graveyard#try-the-interactive-showcase) |
+| [![StudyFlow: PDF → Qwen → notes](./assets/workbench-motion/studyflow.svg)](https://github.com/mouaadarejdal-beep/StudyFlow/blob/main/docs/media/local-qwen-demo.gif) | [![Second Brain: Idea → task → calendar](./assets/workbench-motion/second-brain.svg)](https://github.com/mouaadarejdal-beep/second-brain#from-idea-to-scheduled-task) | [![Graveyard: Commit → file evidence](./assets/workbench-motion/graveyard.svg)](https://mouaadarejdal-beep.github.io/graveyard/) |
 
 ## Preview / Featured build
 
@@ -46,9 +46,9 @@ Capture a rough idea, turn it into a task, and give it a spot on your calendar. 
 
 Inspect evidence behind a file flagged for inactivity. The showcase compares full and shallow Git histories for the same synthetic repository, so you can see what changes when evidence is missing.
 
-[![Graveyard’s full-history showcase, with an interactive cemetery and file evidence panel](https://raw.githubusercontent.com/mouaadarejdal-beep/graveyard/main/docs/images/showcase.jpg)](https://github.com/mouaadarejdal-beep/graveyard#try-the-interactive-showcase)
+[![Graveyard’s full-history showcase, with an interactive cemetery and file evidence panel](https://raw.githubusercontent.com/mouaadarejdal-beep/graveyard/main/docs/images/showcase.jpg)](https://mouaadarejdal-beep.github.io/graveyard/)
 
-[Compare the two cases →](https://github.com/mouaadarejdal-beep/graveyard#try-the-interactive-showcase)
+[Compare the two cases live →](https://mouaadarejdal-beep.github.io/graveyard/) · [Run it locally](https://github.com/mouaadarejdal-beep/graveyard#try-the-interactive-showcase)
 
 ## 03 / Contribution snake
 
