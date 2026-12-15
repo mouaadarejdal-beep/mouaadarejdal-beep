@@ -46,7 +46,7 @@ Inspect evidence behind a file flagged for inactivity. The showcase compares ful
 
 [Compare the two cases live →](https://mouaadarejdal-beep.github.io/graveyard/) · [Run it locally](https://github.com/mouaadarejdal-beep/graveyard#try-the-interactive-showcase)
 
-### MAR Agency · Creative studio website concept
+### [MAR Agency](https://github.com/mouaadarejdal-beep/mar-agency) · Creative studio website concept
 
 A responsive one-page site built in HTML, CSS, and JavaScript. It pairs an animated hero with an interactive before-and-after comparison and a three-tier pricing section. Personal project, built in summer 2026.
 
