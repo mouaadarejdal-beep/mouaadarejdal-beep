@@ -50,6 +50,10 @@ Inspect evidence behind a file flagged for inactivity. The showcase compares ful
 
 A responsive one-page site built in HTML, CSS, and JavaScript. It pairs an animated hero with an interactive before-and-after comparison and a three-tier pricing section. Personal project, built in summer 2026.
 
+[![MAR Agency homepage hero with the Your Brand, Reimagined headline](./assets/mar-agency/hero.png)](./assets/mar-agency/hero.png)
+
+[![MAR Agency pricing section showing the Starter, Pro, and Premium plans](./assets/mar-agency/pricing.png)](./assets/mar-agency/pricing.png)
+
 ## 03 / Contribution snake
 
 <picture>
